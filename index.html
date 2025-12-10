@@ -1,0 +1,170 @@
+<head> 
+  <title>OBMC Contact Us</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="styles.css" rel="stylesheet">
+
+  <style>
+    body{
+        background-image: url("be.png");
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        background-size: cover;
+        margin: 0;
+        padding: 0;
+        border-radius: 5px;
+        align-items: center;
+    }
+
+    form {
+       background-color: ghostwhite;
+       padding: 30px;
+       border-radius: 8px;
+       box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+       margin-top: 30px;
+    }
+
+    h2 {
+        justify-content: center;
+    }
+
+    .section-title {
+        background-color: ghostwhite;
+        padding: 10px 15px;
+        border-radius: 5px;
+        margin-bottom: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-sm navbar-dark bg-light">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" href="#">
+      <img src="logo.png" alt="logo" height="50px" width="50px">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html" style=" color: black;">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="aboutus.html" style=" color: black;">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contactus.html" style=" color: black;">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="enroll.html" style=" color: black;">Enroll</a></li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search">
+        <button class="btn btn-outline-light" type="submit">Search</button>
+      </form>
+
+    </div>
+  </div>
+</nav>
+
+<br>
+<br>
+<br>
+
+<h1 style="text-align:center; color: aliceblue;">
+  <img src="logo.png" style="width: 70px; height: 70px;">
+  OBMC Student Enrollment form
+</h1>
+
+<br>
+
+
+<div class="container">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-6">
+
+      <form class="form">
+        <h2 class="mb-4">Student information form</h2>
+
+        <div class="mb-3 mt-3">
+          <label for="name" class="form-label">First name:</label>
+          <input type="text" class="form-control" id="name" placeholder="Enter name" name="name">
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Last name:</label>
+          <input type="text" class="form-control" id="email" placeholder="Enter email" name="email">
+        </div>
+
+        <div class="mb-3">
+            <label for="bday">Enter your birth date:</label>
+            <input type="date" id="bday" name="bday" max="2025-12-10">
+        </div>
+
+        
+      
+    <div class="mb-3">
+       <label for="gender" class="form-label">Gender:</label>
+       <select class="form-control" id="gender" name="gender">
+       <option value="" selected disabled>Select gender</option>
+        <option value="Male">Male</option>
+       <option value="Female">Female</option>
+       </select>
+        </div>
+
+
+    <div class="mb-3">
+      <label for="grade" class="form-label">Grade:</label>
+      <select class="form-control" id="grade" name="grade">
+       <option value="" selected disabled>Select grade</option>
+       <option value="7">7</option>
+       <option value="8">8</option>
+       <option value="9">9</option>
+       <option value="10">10</option>
+          </select>
+        </div>
+
+        <h2> Contact details </h2>
+
+        <div class="mb-3">
+          <label for="emailadd" class="form-label">Email address:</label>
+          <input type="text" class="form-control" id="emailadd" placeholder="Enter email" name="emailadd">
+        </div>
+
+        <div class="mb-3">
+          <label for="phonenum" class="form-label">Phone number:</label>
+          <input type="text" class="form-control" id="phonenum" placeholder="Enter phone number" name="phonenum">
+        </div>
+
+        <div class="mb-3">
+          <label for="message" class="form-label">Enter message:</label>
+          <textarea class="form-control" id="message" name="message" rows="3" placeholder="Type your message here"></textarea>
+        </div>
+
+       
+
+        <h2>Other details</h2>
+
+     
+        <div class="mb-3">
+          <label class="form-label">Mode of learning:</label><br>
+          <input type="radio" name="gender" value="Male"> Online 
+          <input type="radio" name="gender" value="Female"> F2F
+        </div>
+       
+
+        <div class="mb-3">
+           <input type="checkbox" name="agreement" value="agreement">
+           <label class="agreement">I check and agree with the school policy. </label>
+        </div>
+      
+         <div class="mb-3">
+          <button type="submit" class="btn btn-primary w-100">Send Message</button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+</div>
+</body>
